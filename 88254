@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oladipo Job Opeyemi - Resume</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="theme-container">
+        <button id="theme-btn">Toggle Theme</button>
+    </div>
+
+    <div class="resume-card">
+        
+        <!-- PROFILE ACCENT BLOCK: Picture loaded FIRST to sit on top -->
+        <div class="profile">
+            <img id="profile-pic" src="avatar.jpg" alt="Oladipo Job Opeyemi">
+            <h1>Oladipo Job Opeyemi</h1>
+            <div class="title">Data Analyst & M&E Specialist</div>
+            <div class="address">Flat 1, Mima Estate, G.R.A Roundabout, Daura Road, Katsina</div>
+            <div class="contact">
+                <a href="mailto:talk2yemioladipo@yahoo.com">talk2yemioladipo@yahoo.com</a> | 08032321465
+            </div>
+        </div>
+        
+        <hr>
+
+        <!-- SUMMARY SECTION -->
+        <h2>Summary</h2>
+        <p class="summary-text">
+            Results-driven professional with experience in data management, analysis and reporting. Proven ability to collect, analyse, and interpret data to inform decision-making. Skilled in M&E tools and software, with a strong analytical and problem-solving mindset.
+        </p>
+
+        <!-- SKILLS SECTION -->
+        <h2>Technical Skills</h2>
+        <div class="skills-tags">
+            <span>Data collection and analysis</span>
+            <span>Indicator development and tracking</span>
+            <span>Survey design and implementation</span>
+            <span>Data quality assurance</span>
+            <span>Report writing and dissemination</span>
+            <span>Microsoft Office Suite</span>
+            <span>Data visualization software</span>
+            <span>Attention to detail</span>
+        </div>
+
+        <h2>Soft Skills</h2>
+        <div class="skills-tags soft-skills">
+            <span>Strong analytical skills</span>
+            <span>Problem-solving</span>
+            <span>Excellent communication</span>
+            <span>Interpersonal skills</span>
+            <span>Self-supervision</span>
+        </div>
+
+        <!-- EXPERIENCE SECTION -->
+        <h2>Professional Experience</h2>
+
+        <div class="job">
+            <h3>Data Collector</h3>
+            <div class="company-info">AHIS, Kaduna, Nigeria | <span class="date">01/2026 – 02/2026</span></div>
+            <ul class="job-bullets">
+                <li>Conducted data collection for assessment of service readiness in ANC unit, Family planning unit, Labour and Delivery unit and surgical unit in various primary and secondary health facilities in Kaduna state.</li>
+                <li>Managed and analyzed data, ensuring accuracy and quality.</li>
+            </ul>
+        </div>
+
+        <div class="job">
+            <h3>Education Consultant and Quality Assurance Officer</h3>
+            <div class="company-info">The Sprouters College, Katsina | <span class="date">09/2024 - Till Date</span></div>
+            <ul class="job-bullets">
+                <li>Termly planning of teaching staff scheme of work.</li>
+                <li>Weekly evaluation of teaching learning processes.</li>
+                <li>Develop tools to measure and analyse teachers performance.</li>
+                <li>Training and recruitment of new staff.</li>
+            </ul>
+        </div>
+
+        <div class="job">
+            <h3>Local Community Trainer</h3>
+            <div class="company-info">Technoserve Nigeria, Katsina, Nigeria | <span class="date">12/2019 – 07/2021</span></div>
+            <ul class="job-bullets">
+                <li>Supported with the implementation of the project’s M&E plan.</li>
+                <li>Consistently met all donor deadlines for reporting farm performance data throughout each farming season.</li>
+                <li>Provided key insights on yield trends, fertilizer use, and water management practices through clear and concise reports.</li>
+                <li>Delivered training to field staffs on practical skills to reduce post-harvest loss using solar dryers and cold storage.</li>
+                <li>Engaged with stakeholders to facilitate the delivery of the project’s objectives.</li>
+            </ul>
+        </div>
+
+        <div class="job">
+            <h3>Data Collector</h3>
+            <div class="company-info">AHIS, Katsina, Nigeria | <span class="date">02/2021 – 03/2021</span></div>
+            <ul class="job-bullets">
+                <li>Conducted data collection for assessment of service readiness in primary and secondary health facilities in Katsina state.</li>
+                <li>Managed and analyzed data, ensuring strict accuracy and quality rules.</li>
+            </ul>
+        </div>
+
+        <div class="job">
+            <h3>Mathematics and Further Mathematics Teacher</h3>
+            <div class="company-info">Gobarau Academy, Katsina, Nigeria | <span class="date">2021 - 2022</span></div>
+            <ul class="job-bullets">
+                <li>Successfully tutored and mentored students in Mathematics and Further Maths.</li>
+                <li>Teaching, planning educational activities, and keeping analytical records of students.</li>
+                <li>Promoting qualitative learning using technologies.</li>
+            </ul>
+        </div>
+
+        <div class="job">
+            <h3>Mathematics Teacher</h3>
+            <div class="company-info">Mariamoh Ajiri Memorial International College, Katsina | <span class="date">2019 – 2021</span></div>
+            <div class="company-info">Hikima College, Katsina | <span class="date">2016 – 2019</span></div>
+        </div>
+
+        <!-- EDUCATION SECTION -->
+        <h2>Education</h2>
+        <div class="job">
+            <h3>Bachelor of Electrical Engineering</h3>
+            <div class="company-info">University of Ilorin, Ilorin, Nigeria | <span class="date">2011</span></div>
+        </div>
+        <div class="job">
+            <h3>Professional Diploma in Education</h3>
+            <div class="company-info">Ahmadu Bello University, Zaria, Nigeria | <span class="date">2013 - 2014</span></div>
+        </div>
+
+        <!-- CERTIFICATIONS SECTION -->
+        <h2>Professional Development Courses</h2>
+        <ul class="certifications-list">
+            <li>Monitoring and Evaluation in Global Health – University of Washington (2021)</li>
+            <li>Leadership and Personal Development Course – Source Institute (2013)</li>
+            <li>Management of International Health and Safety (HSE Competent III)</li>
+            <li>Cisco Certified Network Associate (CCNA) (2012)</li>
+        </ul>
+
+    </div>
+
+</body>
+</html>

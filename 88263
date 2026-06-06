@@ -1,0 +1,200 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa;
+    color: #212529;
+    margin: 0;
+    padding: 15px;
+    transition: background-color 0.3s, color 0.3s;
+    line-height: 1.6;
+}
+
+.theme-container {
+    text-align: right;
+    max-width: 650px;
+    margin: 0 auto 15px auto;
+}
+
+#theme-btn {
+    padding: 8px 16px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    background-color: #212529;
+    color: #fff;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.resume-card {
+    background-color: #ffffff;
+    max-width: 650px;
+    margin: 0 auto;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+
+/* --- SYSTEM TO ALIGN PICTURE ABOVE YOUR NAME --- */
+.profile {
+    display: flex;
+    flex-direction: column;   /* Stacks everything vertically */
+    align-items: center;      /* Centers the picture and text horizontally */
+    text-align: center;       /* Centers text alignment */
+    margin-bottom: 15px;
+}
+
+/* --- CLIPS THE LARGE PICTURE INTO A NEAT 120PX CIRCLE --- */
+#profile-pic {
+    width: 120px;             
+    height: 120px;            
+    object-fit: cover;        /* Prevents your photo stretching distortion */
+    border-radius: 50%;       /* Cuts your square picture file into a clean circle */
+    border: 3px solid #2563eb;/* Professional blue layout border */
+    margin-bottom: 15px;      /* Clear vertical spacing above your name */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.profile h1 {
+    margin: 0 0 5px 0;
+    font-size: 26px;
+    color: #0f172a;
+    letter-spacing: -0.5px;
+}
+
+.title {
+    color: #2563eb;
+    font-weight: 600;
+    margin: 0 0 12px 0;
+    font-size: 15px;
+}
+
+.contact, .address {
+    font-size: 13px;
+    color: #475569;
+    margin: 4px 0;
+}
+
+.contact a {
+    color: #2563eb;
+    text-decoration: none;
+}
+
+hr {
+    border: 0;
+    height: 1px;
+    background: #e2e8f0;
+    margin: 25px 0;
+}
+
+h2 {
+    color: #0f172a;
+    font-size: 18px;
+    border-left: 4px solid #2563eb;
+    padding-left: 12px;
+    margin-top: 25px;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* Summary text styling */
+.summary-text {
+    font-size: 14px;
+    color: #334155;
+    margin: 0;
+    text-align: justify;
+}
+
+.job {
+    margin-bottom: 22px;
+}
+
+.job h3 {
+    margin: 0 0 3px 0;
+    font-size: 16px;
+    color: #1e293b;
+}
+
+.company-info {
+    font-size: 13px;
+    color: #64748b;
+    margin: 0 0 8px 0;
+    font-weight: 500;
+}
+
+.date {
+    color: #2563eb;
+    font-weight: 600;
+}
+
+.job-bullets, .certifications-list {
+    padding-left: 18px;
+    margin: 5px 0;
+}
+
+.job-bullets li, .certifications-list li {
+    font-size: 13.5px;
+    margin-bottom: 6px;
+    color: #334155;
+}
+
+/* Base Badge Settings */
+.skills-tags span {
+    display: inline-block;
+    background-color: #e7f3ff;
+    color: #007bff;
+    padding: 6px 12px;
+    border-radius: 15px;
+    font-size: 12px;
+    margin: 4px;
+    font-weight: 500;
+}
+
+/* Unique Style for Soft Skills Badges */
+.skills-tags.soft-skills span {
+    background-color: #f0fdf4;
+    color: #16a34a;
+}
+
+/* Dark Mode Overrides */
+body.dark-mode {
+    background-color: #0f172a;
+    color: #cbd5e1;
+}
+
+body.dark-mode .resume-card {
+    background-color: #1e293b;
+    box-shadow: 0 4px 25px rgba(0,0,0,0.4);
+}
+
+/* --- UPDATES THE PICTURE BORDER COLOR FOR DARK MODE BALANCE --- */
+body.dark-mode #profile-pic {
+    border-color: #93c5fd;
+}
+
+body.dark-mode h2, body.dark-mode .profile h1, body.dark-mode .job h3 {
+    color: #f8fafc;
+}
+
+body.dark-mode .company-info, body.dark-mode .contact, body.dark-mode .address, body.dark-mode .summary-text {
+    color: #94a3b8;
+}
+
+body.dark-mode .job-bullets li, body.dark-mode .certifications-list li {
+    color: #cbd5e1;
+}
+
+body.dark-mode .skills-tags span {
+    background-color: #1e3a8a;
+    color: #93c5fd;
+}
+
+body.dark-mode .skills-tags.soft-skills span {
+    background-color: #14532d;
+    color: #4ade80;
+}
+
+body.dark-mode #theme-btn {
+    background-color: #f8fafc;
+    color: #0f172a;
+}
